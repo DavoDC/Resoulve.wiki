@@ -15,7 +15,7 @@
 * Don’t delete “required” folder … it isn’t named like that for nothing :D 
 
 
-### 4.	Play the game by clicking on SlickGame.exe
+### 4.	Play the game by clicking on _SlickGame.exe_
 
 
-### 5.	Please take this [short playtesting survey](https://www.surveymonkey.com/r/TSXLDQP)!
+## 5.	Please take this [short playtesting survey](https://www.surveymonkey.com/r/TSXLDQP)!
