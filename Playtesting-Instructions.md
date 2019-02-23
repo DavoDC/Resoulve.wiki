@@ -1,4 +1,4 @@
-### 1.	Download the game here 
+### 1.	Download the game here (ADD LINK)
 * Windows compatible only!
 * Requires Java!
   * Check if its installed [here](https://www.java.com/en/download/installed.jsp)
