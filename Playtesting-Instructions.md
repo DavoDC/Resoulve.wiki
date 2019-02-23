@@ -1,7 +1,7 @@
 ### Step 1.	Download the game [here](https://drive.google.com/open?id=1eTpgoINORKLvOSN0iQ6mpzZKhfuqplX2)
 * Runs on Windows (Easily)
 * Runs on Mac (But requires an extra program)
-* Requires Java!  (Applies for ll operating systems)
+* Requires Java!  (Applies for all operating systems)
   * Check if its installed [here](https://www.java.com/en/download/installed.jsp)
   * Most computers already have it
 
