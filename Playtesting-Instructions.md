@@ -1,4 +1,4 @@
-### 1.	Download the game here (LINK COMING)
+### 1.	Download the game [here](https://drive.google.com/open?id=1eTpgoINORKLvOSN0iQ6mpzZKhfuqplX2)
 * Windows compatible only!
 * Requires Java!
   * Check if its installed [here](https://www.java.com/en/download/installed.jsp)
