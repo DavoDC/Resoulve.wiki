@@ -1,7 +1,7 @@
 ### Step 1.	Download the game [here](https://drive.google.com/open?id=1eTpgoINORKLvOSN0iQ6mpzZKhfuqplX2)
-* Runs on Windows (easily)
-* Runs on Mac (but requires an extra program)
-* Requires Java!
+* Runs on Windows (Easily)
+* Runs on Mac (But requires an extra program)
+* Requires Java!  (Applies for ll operating systems)
   * Check if its installed [here](https://www.java.com/en/download/installed.jsp)
   * Most computers already have it
 
@@ -21,4 +21,4 @@
   * Follow instructions [here](https://www.youtube.com/watch?v=337pXjmvAhc&feature=youtu.be&t=60)
 
 
-## Step 5.	Please take this [short playtesting survey](https://www.surveymonkey.com/r/TSXLDQP)!
+## Step 5. Please take this [short playtesting survey](https://www.surveymonkey.com/r/TSXLDQP)!
