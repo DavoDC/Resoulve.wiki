@@ -1,8 +1,8 @@
 ### 1.	Download the game here 
 * Windows compatible only!
 * Requires Java!
-** Check if its installed here
-** Most computers already have it)
+  * Check if its installed [here](https://www.java.com/en/download/installed.jsp)
+  * Most computers already have it
 
 ### 2.	Read the advice below: 
 * Check out the controls screen!
