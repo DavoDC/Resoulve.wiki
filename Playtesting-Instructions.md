@@ -6,8 +6,9 @@
   * Most computers already have it
 
 ### Step 2.	Extract the game
+* Right click on the downloaded ZIP file and select Extract
+* If there is no option to do this, you need a program
 * I recommend using [7zip](https://www.7-zip.org/)
-* Don’t delete “required” folder … it isn’t named like that for nothing :D 
 
 ### Step 3.	Read the advice below: 
 * Check out the controls screen!
