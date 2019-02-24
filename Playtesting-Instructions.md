@@ -16,5 +16,5 @@
   * Download "WineBottler" [here](http://winebottler.kronenberg.org/)
   * Follow instructions [here](https://www.youtube.com/watch?v=337pXjmvAhc&feature=youtu.be&t=60)
 
-### Step 5. (Optional but appreciated)  Give feedback
+### Step 4. (Optional but appreciated)  Give feedback
 * Please take this [short playtesting survey](https://www.surveymonkey.com/r/TSXLDQP)!
