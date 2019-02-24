@@ -8,6 +8,6 @@ He must find his way home, using his wits, avoiding the perils of the land...
 - Adventure
 
 ## Technical
-# Language: Java 
-# Engine
+### Language: Java 
+### Engine
 This game uses **Slick2d**. I recognize this is a simple library but it is enough for this simple game
