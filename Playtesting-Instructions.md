@@ -10,17 +10,11 @@
 * If there is no option to do this, you need a program
 * I recommend using [7zip](https://www.7-zip.org/)
 
-## Step 3. (Optional but Recommended) Read the advice below: 
-* Check out the controls screen!
-* Read all information boxes very closely! They reveal, subtly, how you can progress!
-* Use science! 😉 
-
-### Step 4. Play the game 
+### Step 3. Play the game 
 * Windows = Just click on _SlickGame.exe_
 * Mac = 
   * Download "WineBottler" [here](http://winebottler.kronenberg.org/)
   * Follow instructions [here](https://www.youtube.com/watch?v=337pXjmvAhc&feature=youtu.be&t=60)
 
-
-### Step 5. (Optional But Appreciated)  Give feedback
-Please take this [short playtesting survey](https://www.surveymonkey.com/r/TSXLDQP)!
+### Step 5. (Optional but appreciated)  Give feedback
+* Please take this [short playtesting survey](https://www.surveymonkey.com/r/TSXLDQP)!
