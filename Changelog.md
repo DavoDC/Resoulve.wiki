@@ -3,6 +3,6 @@
 * The "original Demo"
 
 ## Version 0.1.1
-* Turned down intentional glitchiness of Floppy Disk
+* Changed Floppy Disk glitch effect
 
 ## Version 0.2
