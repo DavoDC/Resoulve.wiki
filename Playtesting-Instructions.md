@@ -1,4 +1,4 @@
-### Step 1.	Download the game [here](https://drive.google.com/open?id=1eTpgoINORKLvOSN0iQ6mpzZKhfuqplX2)
+### Step 1.	Download the game [here](https://drive.google.com/open?id=1Xu9V4s6Hpazq6wCJXugeJX0D9r8hqv9F)
 * Runs on Windows (easily)
 * Runs on Mac (but requires an extra program)
 * Requires Java!  (applies for all operating systems)
