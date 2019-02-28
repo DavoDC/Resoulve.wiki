@@ -1,5 +1,5 @@
 ### Step 1. Download the game
-* Click on this [Google Drive Link](https://drive.google.com/openid=1Xu9V4s6Hpazq6wCJXugeJX0D9r8hqv9F)
+* Click on this [Google Drive Link](https://drive.google.com/open?id=1Xu9V4s6Hpazq6wCJXugeJX0D9r8hqv9F)
 
 ### Step 2. Extract the game
  * Right click on the downloaded ZIP file and select Extract
