@@ -18,7 +18,7 @@
   * Use the process to open SlickGame.exe 
 
 * **If you get a Java Version Error**
- * Fix by downloading the Java for your OS from [Java's download page](https://www.java.com/en/download/manual.jsp)
+  * Fix by downloading the Java for your OS from [Java's download page](https://www.java.com/en/download/manual.jsp)
 
 
 ### Step 4. Give feedback (optional but appreciated)  
