@@ -8,10 +8,10 @@
 
 ### Step 3. Play the game 
 * **For Windows Users**= Just click on _SlickGame.exe_
-* ** For Mac Users** = 
+* **For Mac Users** = 
   * Download "WineBottler" [at WineBottler's site](http://winebottler.kronenberg.org/)
   * Follow instructions [on this video](https://www.youtube.com/watch?v=337pXjmvAhc&feature=youtu.be&t=60)
-* ** For Java version error ** 
+* **For Java version error ** 
  * Download Java for your OS from [Java's download page](https://www.java.com/en/download/manual.jsp)
 
 ### Step 4. Give feedback (optional but appreciated)  
