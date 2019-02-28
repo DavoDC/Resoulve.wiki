@@ -10,7 +10,8 @@
 * Navigate to where the ZIP was extracted to
 * Open the "Deployable" folder
 
-* **For Windows Users**= Click on SlickGame.exe 
+* **For Windows Users** = 
+ * Click on SlickGame.exe 
 
 * **For Mac Users** = 
   * Download "WineBottler" [at WineBottler's site](http://winebottler.kronenberg.org/)
