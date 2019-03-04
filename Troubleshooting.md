@@ -1,5 +1,7 @@
 ## The game doesn't start!
 
+There are two possibilities: 
+
 ### Java Version Error
 * Your computer is missing a magical thing called Java!
 * To install Java, visit [this link to Java's Download Page.](https://www.java.com/en/download/manual.jsp)
