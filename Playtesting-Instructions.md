@@ -6,7 +6,7 @@
  * If there is no option to do this, you need a program
  * I recommend using 7zip, which can be downloaded from [7zip's site](https://www.7-zip.org/)
 
-### Step 3. Play the game 
+### Step 3. Play the game 🎉
 * Navigate to where the ZIP was extracted to
 * Open the "Deployable" folder
 * Click on SlickGame.exe to start the game! (or click [this link if you're a Mac user)](https://github.com/DavoDC/SlickGame/wiki/Playing-on-a-Mac)
