@@ -9,7 +9,7 @@
 ### Step 3. Play the game 
 * Navigate to where the ZIP was extracted to
 * Open the "Deployable" folder
-* Click on SlickGame.exe to start the game!
+* Click on SlickGame.exe to start the game! (or [click here if you're a Mac user)](https://github.com/DavoDC/SlickGame/wiki/Playing-on-a-Mac)
 * If it didn't start, [check the troubleshooting page!](https://github.com/DavoDC/SlickGame/wiki/Troubleshooting)
 
 ### Step 4. Give feedback (optional but appreciated)  
