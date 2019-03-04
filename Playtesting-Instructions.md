@@ -10,7 +10,7 @@
 * Navigate to where the ZIP was extracted to
 * Open the "Deployable" folder
 * Click on SlickGame.exe to start the game!
-  * If it didn't start = [Read this page!] (https://github.com/DavoDC/SlickGame/wiki/Troubleshooting)
+* If it didn't start, [check the troubleshooting page!](https://github.com/DavoDC/SlickGame/wiki/Troubleshooting)
 
 ### Step 4. Give feedback (optional but appreciated)  
 * Please take this [short playtesting survey](https://www.surveymonkey.com/r/TSXLDQP)!
