@@ -1,0 +1,16 @@
+## The game doesn't start!
+
+### Java Version Error
+Your computer doesn't have Java
+Install according to your OS at Java's Website
+
+## File Structure Disturbed
+SlickGame.exe must have the 
+Other configurations
+If you delete "required" folder, the game will not start
+
+## I got stuck and can't move the player!
+Sorry! This will be fixed in the future
+Please restart the game and retry!  
+If your strategy is developed, the game can be finished can be finished in under 5 minutes. 
+The game can be completed, just so you know. 
