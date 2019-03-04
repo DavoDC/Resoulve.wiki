@@ -18,4 +18,4 @@ For example, if you delete the "required" folder, the game will not start.
 Sorry! This will be fixed in the future
 Please restart the game and retry!  
 If your strategy is developed, the game can be finished can be finished in under 5 minutes. 
-The game can be completed, just so you know. 
+Just so you know, the game has been completed by the creator and others! 
