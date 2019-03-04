@@ -9,16 +9,8 @@
 ### Step 3. Play the game 
 * Navigate to where the ZIP was extracted to
 * Open the "Deployable" folder
-
-* **For Windows Users** = Click on SlickGame.exe 
-
-* **For Mac Users** = 
-  * Download "WineBottler" [at WineBottler's site](http://winebottler.kronenberg.org/)
-  * Follow instructions [on this video](https://www.youtube.com/watch?v=337pXjmvAhc&feature=youtu.be&t=60)
-  * Use the process to open SlickGame.exe 
-
-* **If you get a Java Version Error** = Fix by downloading the Java for your OS from [Java's site](https://www.java.com/en/download/manual.jsp)
-
+* Click on SlickGame.exe to start the game!
+  * If it didn't start = [Read this page!] (https://github.com/DavoDC/SlickGame/wiki/Troubleshooting)
 
 ### Step 4. Give feedback (optional but appreciated)  
 * Please take this [short playtesting survey](https://www.surveymonkey.com/r/TSXLDQP)!
