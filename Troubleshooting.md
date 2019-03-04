@@ -2,8 +2,9 @@
 
 There are two possibilities: 
 
-### Java Version Error
+### Java is Missing
 * Your computer is missing a magical thing called Java!
+* You probably got a "Java Version Error" 
 * To install Java, visit [this link to Java's Download Page.](https://www.java.com/en/download/manual.jsp)
 * If you want to know what Java is, please click on [this link to find out.](https://www.java.com/en/download/faq/whatis_java.xml)
 
