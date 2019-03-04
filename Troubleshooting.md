@@ -2,9 +2,9 @@
 
 ### Java Version Error
 Your computer doesn't have Java
-Install according to your OS at Java's Website
+Install according to your OS at [Java's site](https://www.java.com/en/download/manual.jsp)
 
-## File Structure Disturbed
+### File Structure Disturbed
 SlickGame.exe must have the 
 Other configurations
 If you delete "required" folder, the game will not start
