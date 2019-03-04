@@ -1,8 +1,7 @@
 ## The game doesn't start!
 
 ### Java Version Error
-Your computer doesn't have Java
-Install according to your OS at [Java's site](https://www.java.com/en/download/manual.jsp)
+Your computer doesn't have Java installed. Install it according to your OS at [Java's site](https://www.java.com/en/download/manual.jsp)
 
 ### File Structure Disturbed
 SlickGame.exe must have the 
