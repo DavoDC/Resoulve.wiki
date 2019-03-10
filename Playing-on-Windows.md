@@ -3,8 +3,7 @@
 
 ### Step 2. Extract/Uncompress the game
  * Right click on the downloaded ZIP file and select Extract
- * If there is no option to do this, you need a program
- * I recommend using 7zip, which can be downloaded from [7zip's site](https://www.7-zip.org/)
+ * If you're having trouble, please check out this [linked tutorial]()
 
 ### Step 3. Play the game 🎉
 * Navigate to where the ZIP was extracted to
