@@ -1,3 +1,8 @@
+**Note**
+This page is under construction
+Playing on a Mac is very difficult 
+
+
 ### Step 1. Download the (compressed) game
 * Click on this [Google Drive Link](https://drive.google.com/open?id=1Xu9V4s6Hpazq6wCJXugeJX0D9r8hqv9F)
 
