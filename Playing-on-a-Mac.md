@@ -1,6 +1,5 @@
 **Note**
-This page is under construction
-Playing on a Mac is very difficult 
+This page is under construction. Playing on a Mac is very difficult 
 
 
 ### Step 1. Download the (compressed) game
