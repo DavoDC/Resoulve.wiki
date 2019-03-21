@@ -1,3 +1,5 @@
+**Note:** This tutorial only applies to the Windows OS. It is near impossible to run it on a Mac. I recommend that Mac users use a library PC instead, using [this linked tutorial](www.link)
+
 ### Step 1. Download the game
 * Click on this [Google Drive Link](https://drive.google.com/open?id=1Xu9V4s6Hpazq6wCJXugeJX0D9r8hqv9F)
 * Download the ZIP file
