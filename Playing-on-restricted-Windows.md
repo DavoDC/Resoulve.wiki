@@ -9,7 +9,7 @@
 * Run the installer and follow the prompts. Make sure you **choose the option to run it after installing**
 * The program will open. Leave it open and go to the downloads folder
 * Click on the file path at the top and copy it 
- * It will be something like "\\uniwa.uwa.edu.au\userhome\StudentsX\12345678\Downloads
+  * It will be something like "\\uniwa.uwa.edu.au\userhome\StudentsX\12345678\Downloads
 * Go back to the program. Paste the file path into the program's file path, under the buttons
 * Select the EE9 VX-X-X zip file in the program, and click the blue Extract button. A window will open. Press ok
 * Well done, you have extracted the game
