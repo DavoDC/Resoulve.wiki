@@ -3,15 +3,16 @@
 * The file will appear as "EE9 VX-X-X" , in the downloads folder
 
 ### Step 2. Extract/Uncompress the game
-* This step requires a secondary program on restricted computers
-* Download the installer for [from this link] (https://portableapps.com/apps/utilities/7-zip_portable), by clicking the green button
-* After it is downloaded, you will find "7-ZipPortable_19.00.paf.exe" in downloads
+* We need a special extractor program since the admin disabled File Explorer's extract feature
+* Download the installer for the program, "7Zip", [from this link] (https://portableapps.com/apps/utilities/7-zip_portable), by clicking the green button
+* After it is downloaded, you will find "7-ZipPortable_19.00.paf" in downloads
 * Run the installer and follow the prompts. Make sure you **choose the option to run it after installing**
-* The program will open. Leave it open and go to the downloads folder
-* Click on the file path at the top and copy it 
-  * It will be something like "\\uniwa.uwa.edu.au\userhome\StudentsX\12345678\Downloads
-* Go back to the program. Paste the file path into the program's file path, under the buttons
-* Select the EE9 VX-X-X zip file in the program, and click the blue Extract button. A window will open. Press ok
+* 7Zip will open. Leave it open. Next, we will navigate to the compressed game within 7Zip. 
+* Leave 7zip open and go to the downloads folder in File Explorer
+* Click on the file path at the top and copy it. Here is a [linked example of a selected file path](https://www.howtogeek.com/wp-content/uploads/2017/02/11_copying_path_to_folder.png)
+  * In your case, the path will be something like "\\uniwa.uwa.edu.au\userhome\StudentsX\12345678\Downloads
+* Go back to 7Zip  Paste the file path into the program's file path, under the buttons
+* Select the "EE9..." compressed file in the program, and click the blue minus Extract button. A window will open. Press ok
 * Well done, you have extracted the game
 
 ### Step 3. Play the game 🎉
