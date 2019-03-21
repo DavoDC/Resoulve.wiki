@@ -4,7 +4,7 @@
 
 ### Step 2. Extract/Uncompress the game
 * We need a special extractor program since the admin disabled File Explorer's extract feature
-* Download the installer for the program, "7Zip", [from this link] (https://portableapps.com/apps/utilities/7-zip_portable), by clicking the green button
+* Download the installer for the program, "7Zip", [from this link](https://portableapps.com/apps/utilities/7-zip_portable), by clicking the green button
 * After it is downloaded, you will find "7-ZipPortable_19.00.paf" in downloads
 * Run the installer and follow the prompts. Make sure you **choose the option to run it after installing**
 * 7Zip will open. Leave it open. Next, we will navigate to the compressed game within 7Zip. 
