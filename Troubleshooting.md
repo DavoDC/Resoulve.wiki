@@ -14,7 +14,4 @@ There are two possibilities 😄:
 * For example, if you delete the "required" folder, the game will not start.
 
 ## I got stuck and can't move the player!
-Sorry! This will be fixed in the future
-Please restart the game and retry!  
-If your strategy is developed, the game can be finished can be finished in under 5 minutes. 
-Just so you know, the game has been completed by the creator and others! 
+This is actually very rare, but it will be fixed in the future. Please restart the game and retry, its unlikely it will happen again 🙂 
