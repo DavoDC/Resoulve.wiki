@@ -3,7 +3,7 @@
 * The "original Demo"
 
 ## Version 0.1.1
-* Temporarily removed Floppy Disk and Disc
+* Temporarily removed some troublesome items
 * Add version text to main menu
 
 ## Version 0.1.2
