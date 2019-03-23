@@ -6,12 +6,15 @@ He must find his way home, using his wits, avoiding the perils of the land...
 - Topdown 2D
 - RPG
 - Adventure
+- Sci Fi
+- Fantasy
+- Strategy
 
 ## Technical
 ### Language:
-Fully java
+Java only
 ### Engine
-This game uses **Slick2d**. I recognize this is a simple library but it is enough for this simple game
+This game uses a simple Java engine called **Slick2d**
 
 ## About the Developer
 I am Uni student studying Computer Science
