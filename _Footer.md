@@ -1,1 +1,1 @@
-Copyright © 2019 David Charkey. All Rights Reserved. 
+Copyright © 2019 David C. All Rights Reserved. 
