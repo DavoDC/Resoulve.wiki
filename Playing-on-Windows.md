@@ -1,7 +1,5 @@
-### Step 1. Download the game
-* Click on this [Google Drive Link](https://drive.google.com/open?id=1Xu9V4s6Hpazq6wCJXugeJX0D9r8hqv9F)
-* Download the ZIP file
-* Don't worry, the game is less than 100 MB in size
+### Step 1. Get the game
+* Download the game as a ZIP file from this [Google Drive Link](https://drive.google.com/drive/folders/1F6teUWqIetCTeBM3B7E-kX1yRB0dufQv)
 
 ### Step 2. Extract the game
  * Right click on the downloaded ZIP file and select Extract All
