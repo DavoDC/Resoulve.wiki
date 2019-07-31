@@ -14,4 +14,4 @@
 * Please take this [short playtesting survey](https://www.surveymonkey.com/r/TSXLDQP)!
 
 
-**Note:** This tutorial only applies to the Windows OS. It is near impossible to run the game on a Mac. I recommend that Mac users use a Windows library PC instead, using [this linked tutorial](www.link)
+**Note:** This tutorial only applies to the Windows OS. It is near impossible to run the game on a Mac. I recommend that Mac users use a Windows library PC instead, using [this linked tutorial](https://github.com/DavoDC/SlickGame/wiki/Playing-on-restricted-Windows)
