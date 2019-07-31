@@ -3,16 +3,14 @@
 
 ### Step 2. Extract the game
  * Right click on the downloaded ZIP file and select Extract All
- * Follow the steps in the wizard
- * If you're having trouble, please check out this [linked extracting tutorial](https://www.windowscentral.com/how-zip-and-unzip-files-windows-10#unzip_files_windows10)
+ * Having trouble? Check out this [linked extracting tutorial](https://www.windowscentral.com/how-zip-and-unzip-files-windows-10#unzip_files_windows10)
 
 ### Step 3. Play the game 🎉
 * Navigate to where the ZIP was extracted to
-* Open the "Deployable" folder
-* Click on SlickGame.exe to start the game!
+* Find SlickGame.exe and click on it to start the game!
 * If it didn't start, [check the troubleshooting page!](https://github.com/DavoDC/SlickGame/wiki/Troubleshooting)
 
-### Step 4. Give feedback (optional but appreciated)  
+### Step 4. Give feedback (optional but highly appreciated)  
 * Please take this [short playtesting survey](https://www.surveymonkey.com/r/TSXLDQP)!
 
 
