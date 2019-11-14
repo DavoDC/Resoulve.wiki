@@ -3,8 +3,8 @@
 * The "original Demo"
 
 ## Version 0.1.1
-* Temporarily removed some troublesome items
-* Added version text to main menu
+* Removed some troublesome items
+* Added version text to Main Menu
 
 ## Version 0.1.2
 * In development!
