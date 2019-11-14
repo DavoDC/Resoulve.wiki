@@ -1,6 +1,6 @@
 ### Step 1. Download the (compressed) game
-* Click on this [Google Drive Link](https://drive.google.com/open?id=1Xu9V4s6Hpazq6wCJXugeJX0D9r8hqv9F)
-* The file will appear as "EE9 VX-X-X" , in the downloads folder
+* Check the releases (https://github.com/DavoDC/Elusio/releases)
+* The file will appear in the downloads folder
 
 ### Step 2. Extract/Uncompress the game
 * We need a special extractor program since the admin disabled File Explorer's extract feature
