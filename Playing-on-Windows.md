@@ -1,5 +1,5 @@
 ### Step 1. Get the game
-* Download the game as a ZIP file from this [Google Drive Link](https://drive.google.com/drive/folders/1F6teUWqIetCTeBM3B7E-kX1yRB0dufQv)
+* Download the game as a ZIP file from the [Releases Page](https://github.com/DavoDC/Elusio/releases)
 
 ### Step 2. Extract the game
  * Right click on the downloaded ZIP file and select Extract All
