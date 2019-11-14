@@ -9,7 +9,7 @@ There are two possibilities 😄:
 * If you want to know what Java is, please click on [this link to find out.](https://www.java.com/en/download/faq/whatis_java.xml)
 
 ### Folder Name Ignorance 🤪
-* "SlickGame.exe" must be next to the "required" folder. They must be in the same folder. 
+* The .exe must be next to the "required" folder. They must be in the same folder. 
 * Other configurations will not work.
 * For example, if you delete the "required" folder, the game will not start.
 
