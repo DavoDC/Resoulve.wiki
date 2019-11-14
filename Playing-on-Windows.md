@@ -7,7 +7,7 @@
 
 ### Step 3. Play the game 🎉
 * Navigate to where the ZIP was extracted to
-* Find SlickGame.exe and click on it to start the game!
+* Find the .exe and click on it to start the game!
 * If it didn't start, [check the troubleshooting page!](https://github.com/DavoDC/SlickGame/wiki/Troubleshooting)
 
 ### Step 4. Give feedback (optional but highly appreciated)  
