@@ -1,4 +1,4 @@
-## Version 1 (Dec 2018)
+## Version 1.0 (Dec 2018)
 * First version
 * The "original Demo"
 
