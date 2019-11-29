@@ -1,5 +1,5 @@
 ### Step 1. Get the game
-Download the newest game version as a ZIP file from the Releases Page
+* Download the newest game version as a ZIP file from the Releases Page
 
 ### Step 2. Extract/Uncompress the game
 * We need a special extractor program since the admin disabled File Explorer's extract feature
