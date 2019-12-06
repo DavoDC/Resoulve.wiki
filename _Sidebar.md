@@ -1,6 +1,5 @@
 ## [Home](https://github.com/DavoDC/Elusio/wiki)
 ## [About](https://github.com/DavoDC/Elusio/wiki/Information)
-## [How To Play](https://github.com/DavoDC/Elusio/wiki/Playing-on-Windows)
+## [How To Play](https://github.com/DavoDC/Elusio/wiki/How-To-Play)
 ###   [Advice](https://github.com/DavoDC/Elusio/wiki/Gameplay-Advice)
-###   [Without Admin](https://github.com/DavoDC/Elusio/wiki/Playing-on-restricted-Windows)
 ## [Changelog](https://github.com/DavoDC/Elusio/wiki/Changelog)
