@@ -12,6 +12,3 @@ There are two possibilities 😄:
 * The .exe must be next to the "required" folder. They must be in the same folder. 
 * Other configurations will not work.
 * For example, if you delete the "required" folder, the game will not start.
-
-## I got stuck and can't move the player!
-This is actually very rare, but it will be fixed in the future. Please restart the game and retry, its unlikely it will happen again 🙂 
