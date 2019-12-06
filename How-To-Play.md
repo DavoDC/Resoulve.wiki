@@ -9,6 +9,7 @@
 * Navigate to where the ZIP was extracted to
 * Find the .exe file and simply click on it to start!
 * If it didn't start, [check the troubleshooting page!](https://github.com/DavoDC/SlickGame/wiki/Troubleshooting)
+* Getting stuck in-game?, read the [game play advice!] (https://github.com/DavoDC/Elusio/wiki/Gameplay-Advice)
 
 ### Step 4. Give feedback (optional but highly appreciated) 🤗 
 * Please take this [short playtesting survey](https://www.surveymonkey.com/r/TSXLDQP)!
