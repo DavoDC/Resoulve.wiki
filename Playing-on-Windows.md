@@ -1,16 +1,16 @@
-### Step 1. Get the game
-* Download the newest game version as a ZIP file from the [Releases Page](https://github.com/DavoDC/Elusio/releases)
+### Step 1. Get the game 🖥️
+* Download the newest release from the [Releases Page](https://github.com/DavoDC/Elusio/releases) (as a ZIP file)
 
 ### Step 2. Extract the game
  * Right-click on the downloaded ZIP file and select Extract All
  * Having trouble? Check out this [linked extracting tutorial](https://www.windowscentral.com/how-zip-and-unzip-files-windows-10#unzip_files_windows10)
 
-### Step 3. Play the game 🎉
+### Step 3. Play the game 🕹️🎉
 * Navigate to where the ZIP was extracted to
 * Find the .exe file and simply click on it to start!
 * If it didn't start, [check the troubleshooting page!](https://github.com/DavoDC/SlickGame/wiki/Troubleshooting)
 
-### Step 4. Give feedback (optional but highly appreciated)  
+### Step 4. Give feedback (optional but highly appreciated)🤗 
 * Please take this [short playtesting survey](https://www.surveymonkey.com/r/TSXLDQP)!
 
 
