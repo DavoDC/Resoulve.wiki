@@ -1,20 +1,20 @@
 ## Story
-An extraterrestrial has crashed in an unusual, mysterious location
-He must find his way home, using his wits, avoiding the perils of the land...
+You are an extraterrestrial who has crashed in an unusual and mysterious location\
+You must find your way home, using your wits, while avoiding the perils of the land!
 
-## Genres/Themes
-- Topdown 2D
+## Genre
 - RPG
 - Adventure
-- Sci Fi
+- Sci-Fi
 - Fantasy
 - Strategy
+- Topdown 2D
 
 ## Technical
-### Language:
+### Language
 Java only
 ### Engine
-This game uses a simple Java engine called **Slick2d**
+This game uses a simple Java engine called _[Slick2D](http://slick.ninjacave.com/)_
 
 ## About the Developer
-I am Uni student studying Computer Science
+My name is David, and I am an undergraduate Computer Scientist
