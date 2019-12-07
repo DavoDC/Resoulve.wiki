@@ -1,5 +1,4 @@
 # Welcome to the Official Elusio Wiki! 👽
 
-![screenshot](https://github.com/DavoDC/SlickGame/blob/master/Documents/Screenshot.png)
-
-
+## [About](https://github.com/DavoDC/Elusio/wiki/About)
+## [How To Play](https://github.com/DavoDC/Elusio/wiki/How-To-Play)
