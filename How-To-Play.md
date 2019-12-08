@@ -1,5 +1,5 @@
 ### Step 1. Get the game 🖥️
-*** There are NO releases at the moment as the game is in development!**
+** There are NO releases at the moment as the game is in development! **
 * Download the newest release from the [Releases Page](https://github.com/DavoDC/Elusio/releases) (as a ZIP file)
 
 
