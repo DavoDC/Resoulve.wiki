@@ -1,4 +1,4 @@
-## **NOTE: There are NO releases at the moment as the game is in development!**
+## **NOTE: A massive update of the game with many improvements is coming, so old releases have been removed. Please check back later when the new version is released**
 
 ### Step 1. Get the game 🖥️
 * Download the newest release from the [Releases Page](https://github.com/DavoDC/Elusio/releases) (as a ZIP file)
