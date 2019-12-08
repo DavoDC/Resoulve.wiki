@@ -1,5 +1,7 @@
 ### Step 1. Get the game 🖥️
+*** There are NO releases at the moment as the game is in development!**
 * Download the newest release from the [Releases Page](https://github.com/DavoDC/Elusio/releases) (as a ZIP file)
+
 
 ### Step 2. Extract the game
  * Right-click on the downloaded ZIP file and select Extract All
