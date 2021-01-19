@@ -17,4 +17,4 @@ Java only
 This game uses a simple Java engine called _[Slick2D](http://slick.ninjacave.com/)_
 
 ## About the Developer
-My name is David, and I am an undergraduate Computer Scientist
+David, Computer Scientist
