@@ -1,5 +1,5 @@
-### Step 1. Get the game 🖥️ and Java 
-* Download the newest release from the [Releases Page](https://github.com/DavoDC/Resoulve/releases) (as a ZIP file)
+### Step 1. Get the game 🖥️ and Java ☕
+* Download the newest release from the [Releases Page](https://github.com/DavoDC/Resoulve/releases) (as a ZIP file, for Windows only)
 * Download Java from [here](https://www.java.com/en/download/manual.jsp) (Note: You may have it already)
 
 ### Step 2. Extract the game
