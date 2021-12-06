@@ -18,3 +18,7 @@ This game uses a simple Java engine called _[Slick2D](http://slick.ninjacave.com
 
 ## About the Developer
 David, Computer Scientist
+
+## Date
+Mainly developed between 2018 and 2020.
+Around 50 or so commits had to be repushed in 2021 to fix an issue.
